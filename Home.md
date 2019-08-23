@@ -3,4 +3,5 @@
 
 [clg web](https://www.kletech.in)
 
-![image](3d-wallpaper-night-view.jpg)
+![pic]
+(3d-wallpaper-night-view.jpg)
