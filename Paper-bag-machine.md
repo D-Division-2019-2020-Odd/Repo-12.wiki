@@ -14,8 +14,5 @@
 
 
 
-### Raw materials to be used in the machine:
-  * machine
-  * punching machine
-  * paper of our drsired 
+
 
