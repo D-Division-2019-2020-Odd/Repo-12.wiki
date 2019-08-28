@@ -1,5 +1,6 @@
 A paper bag is a bag made of paper, usually kraft paper. Paper bags are commonly used as shopping bags, packaging, and sacks.
 History
+![Image 1](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/images%201.jfif)
 
 In 1852, Francis Wolle, a schoolteacher, invented the first machine to mass-produce paper bags.[1] Wolle and his brother patented the machine and founded the Union Paper Bag Company.
 
