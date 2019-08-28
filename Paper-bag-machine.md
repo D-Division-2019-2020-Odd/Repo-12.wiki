@@ -13,4 +13,5 @@ In 1912, Walter Deubener, a grocer in St. Paul, Minnesota, used cord to reinforc
 Plastic bags were introduced in the 1970s, and thanks to their lower cost, eventually replaced paper bags as the bag of choice for grocery stores.[4] With the trend towards phasing out lightweight plastic bags, though, some grocers and shoppers have switched back to paper bags.[5]
 
 In 2015, the world's largest paper shopping bag was made in the UK and recorded by Guinness World Records.[6]
+![Image 2](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/images%202.jfif)
 
