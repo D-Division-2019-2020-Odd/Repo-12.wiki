@@ -1,5 +1,5 @@
 Introduction
-A paper bag is a bag made of paper, usually kraft paper. Paper bags are commonly used as shopping bags, packaging, and sacks. The paper bag is a new a day vary important and mostly used. The paper bags manufacturing business very good and most profitable business.The paper bags business is low investment and high profits.The paper bags manufacturing business starting main reason is very low cost to start the business and to get more profit.The day by day paper bags demand is increase by shopping mall,manufacturing products,etc.The paper bags are most important thing is this bags eco-friendly.
+     A paper bag is a bag made of paper, usually kraft paper. Paper bags are commonly used as shopping bags, packaging, and sacks. The paper bag is a new a day vary important and mostly used. The paper bags manufacturing business very good and most profitable business.The paper bags business is low investment and high profits.The paper bags manufacturing business starting main reason is very low cost to start the business and to get more profit.The day by day paper bags demand is increase by shopping mall,manufacturing products,etc.The paper bags are most important thing is this bags eco-friendly.
 
 
 
