@@ -27,6 +27,8 @@ These paper bags are for use in the packaging of goods in various industries suc
 * Manual Paper Bag Making Machine
 * Square Bottom Paper Bag Making Machine
 
+[Video 1](https://youtu.be/C1DXc57sW-Y)
+
 # Parts Of a Paper Bag Making Machine
 
 Paper manufacturing device typically has various parts and segments.Each segment serves a specific role in the manufacturing process.
