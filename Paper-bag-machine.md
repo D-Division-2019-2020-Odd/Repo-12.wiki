@@ -31,33 +31,39 @@ These paper bags are for use in the packaging of goods in various industries suc
 
 Paper manufacturing device typically has various parts and segments.Each segment serves a specific role in the manufacturing process.
 
-*  I. Paper bag making machine structure
+*  ## I. Paper bag making machine structure
+
 The structure of the machine is the outward design and appearance of the system.
 The arrangement usually assumes a predetermined shape and size.
 
-*  II. Material feeding part
+*  ## II. Material feeding part
+
 Material feeding section is the entry point of the raw materials into the machine.
 The feeding part is, therefore, the end you insert the raw materials.
 
-*  III. Forming section
+* ##  III. Forming section
+
 Once you have filled the raw materials, they in feed rollers supply them to the feeders.
 The feeders concurrently provide these materials to the sealers and cutters again.
 Feeders ensure the right feeding of the correct bag sizes appropriately.
 
-*  IV. Control unit
+*  ## IV. Control unit
+
 Control unit is the main section from which the machine is controlled or driven.
 This part is essential to the whole operational basis of the device.
 Due to that, the machine’s control must be of better technological capability.
 
-*  V. Discharge rack part
+*  ## V. Discharge rack part
+
 Now the discharge rack part is the ultimate end section of the machine.
 The rack part comprises of the stacker or a conveyor belt.
 The rack parts are usually of different configurations depending on the machine design.
 
-*  VI. Puncture part
+*  ## VI. Puncture part
+
 The puncture part is the segment in the machinery whereby the paper bag punctures introduces holes onto the bag.
 
-*  VII. Break off & Gluing Section
+* ##  VII. Break off & Gluing Section
 
 Gluing section is also another crucial segment of the device.
 In most machinery, you will find it at the rear ends of the paper bag making machines.
