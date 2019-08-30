@@ -68,3 +68,41 @@ The puncture part is the segment in the machinery whereby the paper bag puncture
 Gluing section is also another crucial segment of the device.
 In most machinery, you will find it at the rear ends of the paper bag making machines.
 
+
+How Paper Bag Making Machine Works
+
+
+The operational basis of paper bag making machine is quite simple and direct.
+The simplified process entails raw material feeding, sealing, cutting and finally stacking.
+
+Step 1: Roll Paper Feeding and Folding
+
+Roll paper feeding is the actual initial stage of the operation of the device.The first stage starts with the film unwind gadget.The unwind at this part unwinds the film in the form of rolls into the machine from a feeder roll.The unwinding though occurs in a way that the film tension is still intact.Pneumatic or friction brake provides the adequate necessary film tension required here.The film unwinds in a manner that it gets folded appropriately into the infeed chamber.The film unwinds then takes the film straight into the feed chamber.The feeder rolls after that transfer the film turns into the next segment.Note that feeding is an intermittent operation.
+
+
+Step 2: Paper Bag Forming
+
+
+The paper bag formation process only kicks off once the feeding process ends.During this stage, the feeder rolls from the in-feed section transfer the film materials to the formation stage.The formation stage is the segment whereby the actual fabrication of the paper bag takes place.Basically, to operations occur here.These activities mainly involve: sealing and cutting.The film material passes through the temperature regulated elements for a specific duration.These heat sensitive elements provide an effective sealing to the film.Again, you need to set the sealing time and the quantity of temperature by the type of material you’re processing.Which means that a higher quality material would require a much temperature and longer time for sealing.Separate hardware or a unique accessory in some machinery is responsible for maintaining the temperatures of the sealing elements.After the sealing operation is complete, the materials pass through chiller units which comprise of several rollers.The chiller units bring down the temperature of the fabrics.The chiller rollers perform the cooling process by sprinkling water on the materials.Most importantly, the machine type should conform to the sealing type recommended by the bag design.
+
+Step 3: Cutting
+
+When the sealing process is complete, the materials then pass through the cutters.The cutters have got sharp blades which move upwards and downwards as they act on the fabrics.It’s true to say that the cutting step is the core of the manufacturing process.The blades at the cutting section cut the materials into distinct shapes and sizes.The design of the cutting segment largely determines the type of the machine.
+
+Step 4: Gluing
+
+The glue application comes in after the cutting and folding process is complete.Attaching and combining of several cut pieces takes place here.Specifically, the gluing compartment spreads the glue on the end portions of the paper bags.The gluing application occurs in a longitudinal and a transversal manner.Afterward, the material passes to the next stage.
+
+Step 5: End Folding
+
+Here the almost ready paper bag passes through a system of rollers which presses the paper bags to make them stick intact and comes out wholly in a single piece.The end sections of the bags also get folded appropriately.
+
+Step 6: Paste Bottom
+
+The bottom and the top sections of the different paper bags would require pasting.
+For that reason, the paper bags pass through the pasting segment.
+
+
+Step 7: Finished Bag
+
+After all the process is complete, the bags get transferred to the stacker.
