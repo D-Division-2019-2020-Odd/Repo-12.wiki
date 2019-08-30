@@ -117,3 +117,5 @@ After all the process is complete, the bags get transferred to the stacker.
 
 # References
 [reference to  introduction](https://quora.com)
+
+[process of paper bag machine](https://www.saintytec.com/paper-bag-making-machine/#.XWaExdGTUMk.whatsapp)
