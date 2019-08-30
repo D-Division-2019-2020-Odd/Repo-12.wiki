@@ -22,6 +22,7 @@ These paper bags are for use in the packaging of goods in various industries suc
 
 # Classification of Paper Bag Making Machine
 * Fully Automatic Paper Bag Making Machine
+![image 1](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/Screenshot%20(2).png)
 * Semi-automatic Paper Bag Making Machine
 * Manual Paper Bag Making Machine
 * Square Bottom Paper Bag Making Machine
