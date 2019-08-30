@@ -110,3 +110,6 @@ For that reason, the paper bags pass through the pasting segment.
 ## Step 7: Finished Bag
 
 After all the process is complete, the bags get transferred to the stacker.
+
+
+![image 2](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/Screenshot%20(5).png)
