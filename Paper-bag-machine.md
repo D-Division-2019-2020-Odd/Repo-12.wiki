@@ -71,6 +71,8 @@ In most machinery, you will find it at the rear ends of the paper bag making mac
 
 How Paper Bag Making Machine Works
 
+[Working of paper bag machine](https://youtu.be/7MDkLm3FLJ4)
+
 
 The operational basis of paper bag making machine is quite simple and direct.
 The simplified process entails raw material feeding, sealing, cutting and finally stacking.
