@@ -30,10 +30,10 @@ These paper bags are for use in the packaging of goods in various industries suc
 
 Paper manufacturing device typically has various parts and segments.Each segment serves a specific role in the manufacturing process.
 
-I. Paper bag making machine structure
-II. Material feeding part
-III. Forming section
-IV. Control unit
-V. Discharge rack part
-VI. Puncture part
-VII. Break off & Gluing Section
+*  I. Paper bag making machine structure
+*  II. Material feeding part
+*  III. Forming section
+*  IV. Control unit
+*  V. Discharge rack part
+*  VI. Puncture part
+*  VII. Break off & Gluing Section
