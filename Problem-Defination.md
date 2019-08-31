@@ -47,6 +47,7 @@ for the use of medical purpose.
 ## Identify constraints:
 
 |sl.no.|Constraints|
+|---|---|
 |01|cost of the machine should be less tan 3000|
 |02|size of the machine is as follows L-3ft,W-2ft,H-2ft|
 
