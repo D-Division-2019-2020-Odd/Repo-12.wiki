@@ -40,7 +40,7 @@ Step 1 : Prepare a list of design objectives:
 
 A bag manufacturing company has received requirement from malls to design 
 and manufacture paper bags. its now looking for a machine which can make 
-a paper bags. the machine should be fully automatic and userfgriendly the
+a paper bags. the machine should be fully automatic and userfriendly the
 machine should be portable, the paper bags must manufactured using newspaper
 for the use of medical purpose
 
