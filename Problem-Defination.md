@@ -45,6 +45,20 @@ machine should be portable, the paper bags must manufactured using newspaper
 for the use of medical purpose
 
 
+# List of function
+
+
+|sl.no|Function|
+|---|---|
+|1|automatic machine|
+|2|folding the paper|
+|3|transport of paper|
+|4|cutting the paper|
+|5|gluing the paper|
+|6|end folding of paper|
+|7|indication of end of process|
+
+
 
 
 
