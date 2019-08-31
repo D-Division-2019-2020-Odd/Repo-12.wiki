@@ -71,7 +71,7 @@ Gluing section is also another crucial segment of the device.
 In most machinery, you will find it at the rear ends of the paper bag making machines.
 
 
-How Paper Bag Making Machine Works
+# How Paper Bag Making Machine Works
 
 [Working of paper bag machine](https://youtu.be/7MDkLm3FLJ4)
 
@@ -113,6 +113,8 @@ After all the process is complete, the bags get transferred to the stacker.
 
 
 ![image 2](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/Screenshot%20(5).png)
+
+[video 2](https://youtu.be/3vA05X3f6W4)
 
 
 # References
