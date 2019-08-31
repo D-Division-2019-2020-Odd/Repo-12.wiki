@@ -17,7 +17,7 @@
 |9|portable machine or not|portable|*|||
 |10|plane or printed paper bag|any type|*|||
 |11|quality of paper used|newspaper|||*|
-|12|remote or computer operatable machine|remote|||*|
+|12|remote or computer operatable machine|remote control |||*|
 
 ### Identify client's objectives
 
