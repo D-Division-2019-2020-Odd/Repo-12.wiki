@@ -33,6 +33,19 @@ Step 1 : Prepare a list of design objectives:
 |05|portable|
 |06|any type|
 |07|newspaper|
+|08|stable|
+|09|automatic|
+
+
+# Pair-wise comparison chart
+
+|## objectives|stable|portable|automatic|user friendly|total|
+|---|---|---|---|---|---|
+|stable|***|1|1|1|3|
+|portable|0|***|0|0|0|
+|automatic|0|1|***|1|2|
+|user friendly|0|1|0|***|1|
+
 
 
 ###  Problem definition version1.1
