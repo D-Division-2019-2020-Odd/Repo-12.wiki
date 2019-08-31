@@ -18,7 +18,7 @@
 |11|quality of paper used|newspaper|||*|
 |12|remote or computer operatable machine|remote|||*|
 
-Identify client's objectives
+### Identify client's objectives
 
 Step 1 : Prepare a list of design objectives:
 
