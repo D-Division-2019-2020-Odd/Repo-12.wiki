@@ -5,6 +5,6 @@
 
 Designers - Jeevan , Karthik , Shruti , Vaishnavi .
 
-Clients - Radhika madam
+Clients - Radhika mam
 
-Users - Radhika madam
+Users - Radhika mam
