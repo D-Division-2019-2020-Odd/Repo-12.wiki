@@ -7,7 +7,7 @@
 | sr.no.| Questions such as | Answer | objective | Function | Constraint |
 |---|---|---|---|---|---|
 |1|what kind of machine|Automatic||*||
-|2|user friendly machine or not||*||
+|2|user friendly machine or not|user friendly|*||
 |3|cost of the machine|less than 3000|||*|
 |4|size of the machine|H-2ft,L-3ft,W-2ft|||*|
 |5|size of the bag to be manufactured|||||
