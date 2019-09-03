@@ -11,13 +11,10 @@
 |3|cost of the machine|less than 3000|||*|
 |4|size of the machine|H-2ft,L-2ft,W-2ft|||*|
 |5|size of the bag to be manufactured|width:10.5 cm,length:14.5 cm|||*|
-|6|single colour paper bag or differentcolour to be used|any colour|*|*||
-|7|paper bags with handle or not|any type|*|*||
-|8|paper bags purpose|commerial purpose|*|||
-|9|portable machine or not|portable|*|||
-|10|plane or printed paper bag|any type|*|||
-|11|quality of paper used|newspaper|||*|
-|12|remote or computer operatable machine|remote control |||*|
+|6|paper bags purpose|medical purpose|*|||
+|7|portable machine or not|portable|*|||
+|8|quality of paper used|newspaper|||*|
+|9|remote or computer operatable machine|remote control |||*|
 
 ### Identify client's objectives
 
@@ -27,11 +24,10 @@ Step 1 : Prepare a list of design objectives:
 | sl.No. | Objectives |
 |---|---|
 |01|user friendly|
-|02|any type of bag|
-|03|medical use|
-|04|portable|
-|05|newspaper|
-|06|automatic|
+|02|medical use|
+|03|portable|
+|04|newspaper|
+|05|automatic|
 
 
 # Pair-wise comparison chart
