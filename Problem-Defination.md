@@ -37,10 +37,10 @@ Step 1 : Prepare a list of design objectives:
 # Pair-wise comparison chart
 
 |## objectives|portable|automatic|user friendly|total|
-|---|---|---|---|---|---|
-|portable|0|***|0|0|0|
-|automatic|0|1|***|1|2|
-|user friendly|0|1|0|***|1|
+|---|---|---|---|---|
+|portable|***|0|0|0|
+|automatic|1|***|1|2|
+|user friendly|1|0|***|1|
 
 
 
