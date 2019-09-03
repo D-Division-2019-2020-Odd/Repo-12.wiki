@@ -6,15 +6,15 @@
 
 | sr.no.| Questions such as | Answer | objective | Function | Constraint |
 |---|---|---|---|---|---|
-|1|what kind of machine|Automatic||*||
-|2|user friendly machine or not|user friendly|*||
-|3|cost of the machine|less than 3000|||*|
-|4|size of the machine|H-2ft,L-2ft,W-2ft|||*|
-|5|size of the bag to be manufactured|width:10.5 cm,length:14.5 cm|||*|
-|6|paper bags purpose|medical purpose|*|||
-|7|portable machine or not|portable|*|||
-|8|quality of paper used|newspaper|||*|
-|9|remote or computer operatable machine|remote control |||*|
+|1|what kind of machine?|Automatic||*||
+|2|user friendly machine or not?|user friendly|*||
+|3|cost of the machine?|less than 3000|||*|
+|4|size of the machine?|H-2ft,L-2ft,W-2ft|||*|
+|5|size of the bag to be manufactured?|width:10.5 cm,length:14.5 cm|||*|
+|6|paper bags purpose?|medical purpose|*|||
+|7|portable machine or not?|portable|*|||
+|8|quality of paper used?|newspaper|||*|
+|9|remote or computer operatable machine?|remote control |*|||
 
 ### Identify client's objectives
 
@@ -55,12 +55,7 @@ for the use of medical purpose.
 |01|cost of the machine should be less tan 3000|
 |02|size of the machine is as follows L-3ft,W-2ft,H-2ft|
 |03|size of the bag to be manufactured W-10.5cm,L-15.5cm|
-|04|cost of labours
-|05|access of raw materials
-|06|time duration
-|07|quality of paper
-|08|executable design and control framework
-|09|production capacity
+
 
 
 
@@ -76,13 +71,11 @@ access of raw materials,time duration,quality of paper,executable design and con
 
 |sl.no|Function|
 |---|---|
-|1|automatic machine|
-|2|folding the paper|
-|3|transport of paper|
-|4|cutting the paper|
-|5|gluing the paper|
-|6|end folding of paper|
-|7|indication of end of process|
+|1|fold paper|
+|2|transport  paper|
+|3|cut paper|
+|4|glue paper|
+|5|indication of end of process |
 
 
 ### Problem Definition version1.3:
