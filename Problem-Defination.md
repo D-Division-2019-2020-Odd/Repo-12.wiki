@@ -87,7 +87,8 @@ A bag manufacturing company has received requirement from malls to design and ma
 ### Problem Definition version1.3:
 
 
-A bag manufacturing company has received requirement from malls to design and manufacture various kinds of paper bags.It is now looking for a machine which can make paper bags.the machine should be automatic. It contains the process of folding the paper,transport of paper,cutting of paper,gluing the paper,end folding of paper and indication of end of process.the machine should be fully automatic and userfriendly the machine should be portable, the paper bags must manufactured using newspaper for the use of medical purpose.The machine should cost less than 3000 and size of the machine should be as follows L-3ft,W-2ft,H-2ft. 
+A bag manufacturing company has received requirement from malls to design and manufacture various kinds of paper bags.It is now looking for a machine which can make paper bags.the machine should be automatic. It contains the process of folding the paper,transport of paper,cutting of paper,gluing the paper,end folding of paper and indication of end of process.the machine should be fully automatic and userfriendly the machine should be portable, the paper bags must manufactured using newspaper for the use of medical purpose.The machine should cost less than 3000 and size of the machine should be as follows L-3ft,W-2ft,H-2ft. The size of the bag to be manufactured is W-10.5 and L-15.5inch.  
+
 
 
 
