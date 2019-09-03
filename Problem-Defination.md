@@ -63,10 +63,11 @@ for the use of medical purpose.
 |---|---|
 |01|cost of the machine should be less tan 3000|
 |02|size of the machine is as follows L-3ft,W-2ft,H-2ft|
+|03|size of the bag to be manufactured W-10.5 inch,L-15.5 inch|
 
 ### Problem definition version1.2: 
 
-A bag manufacturing company has received requirement from malls to design and manufacture various kinds of paper bags.It is now looking for a machine which can make paper bags.The machine should cost less than 3000 and size of the machine should be as follows L-3ft,W-2ft,H-2ft. 
+A bag manufacturing company has received requirement from malls to design and manufacture various kinds of paper bags.It is now looking for a machine which can make paper bags.The machine should cost less than 3000 and size of the machine should be as follows L-3ft,W-2ft,H-2ft.The size of the bag to be manufactured is W-10.5 and L-15.5inch.  
 
 
 ##  Identify the function:
