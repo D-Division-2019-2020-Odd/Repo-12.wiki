@@ -24,20 +24,19 @@ Step 1 : Prepare a list of design objectives:
 | sl.No. | Objectives |
 |---|---|
 |01|user friendly|
-|02|medical use|
-|03|portable|
-|04|newspaper|
+|02|portable|
+|04|quality of paper|
 |05|automatic|
 
 
 # Pair-wise comparison chart
 
-|## objectives|portable|automatic|user friendly|total|
-|---|---|---|---|---|
-|portable|***|0|0|0|
-|automatic|1|***|1|2|
-|user friendly|1|0|***|1|
-
+|## objectives|portable|automatic|user friendly|quality of paper|total|
+|---|---|---|---|---|---|
+|portable|***|0|0|0|0|
+|automatic|1|***|1|0|2|
+|user friendly|1|0|***|0|1|
+|qop|1|1|1|***|3|
 
 
 ###  Problem definition version1.1:
