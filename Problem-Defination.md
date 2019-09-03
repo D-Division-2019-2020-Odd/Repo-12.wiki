@@ -48,7 +48,7 @@ Step 1 : Prepare a list of design objectives:
 
 
 
-###  Problem definition version1.1
+###  Problem definition version1.1:
 
 A bag manufacturing company has received requirement from malls to design 
 and manufacture paper bags. its now looking for a machine which can make 
