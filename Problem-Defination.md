@@ -10,7 +10,7 @@
 |2|user friendly machine or not|user friendly|*||
 |3|cost of the machine|less than 3000|||*|
 |4|size of the machine|H-2ft,L-3ft,W-2ft|||*|
-|5|size of the bag to be manufactured||||*|
+|5|size of the bag to be manufactured|widhth:10.5 inch,length:15.5 inch|||*|
 |6|single colour paper bag or differentcolour to be used|any colour|*|*||
 |7|paper bags with handle or not|any type|*|*||
 |8|paper bags purpose|commerial purpose|*|||
