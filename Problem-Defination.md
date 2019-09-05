@@ -7,15 +7,15 @@
 | sr.no.| Questions such as | Answer | objective | Function | Constraint |
 |---|---|---|---|---|---|
 |1|what kind of machine?|Automatic||*||
-|2|user friendly machine or not?|user friendly|*||
-|3|cost of the machine?|less than 3000|||*|
-|4|size of the machine?|H-2ft,L-2ft,W-2ft|||*|
-|5|size of the bag to be manufactured?|width:10.5 cm,length:14.5 cm|||*|
-|6|paper bags purpose?|medical purpose|*|||
-|7|portable machine or not?|portable|*|||
-|8|quality of paper used?|newspaper|||*|
-|9|remote or computer operatable machine?|remote control |*|||
-|10|time duration|2papers/minute|||*|
+|2|whether it should beuser friendly machine or not?|user friendly|*||
+|3|what is the cost of the machine?|less than 3000|||*|
+|4|what is the size of the machine?|H-2ft,L-2ft,W-2ft|||*|
+|5|what size of the bag to be manufactured?|width:10.5 cm,length:14.5 cm|||*|
+|6|what is the purpose of the paper bags?|medical purpose|*|||
+|7|The machine should be portable machine or not?|portable|*|||
+|8|what quality of paper to be used?|newspaper|||*|
+|9|It should be remote or computer operatable machine?|remote control |*|||
+|10|what is the time duration between 2 successive paper bags?|2paper bags/minute|||*|
 |11|quantity of glue|2-3 bottles|||*|
 
 
