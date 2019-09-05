@@ -16,8 +16,8 @@
 |8|quality of paper used?|newspaper|||*|
 |9|remote or computer operatable machine?|remote control |*|||
 |10|time duration|2papers/minute|||*|
-|11|quantity of glue|||*|
-|12|
+|11|quantity of glue|2-3 bottles|||*|
+
 
 
 
@@ -57,7 +57,7 @@ for the use of medical purpose.
 
 |sl.no.|Constraints|
 |---|---|
-|01|cost of the machine should be less tan 3000|
+|01|cost of the machine should be less than 3000|
 |02|size of the machine is as follows L-3ft,W-2ft,H-2ft|
 |03|size of the bag to be manufactured W-10.5cm,L-15.5cm|
 |04|time duration per paper out come is 30seconds|
