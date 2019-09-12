@@ -20,7 +20,7 @@ access of raw materials,time duration,quality of paper,executable design and con
 
 |SL.NO|FUNCTIONS OF SYSTEM|
 |----|----|
-|1|Intake the paper|
+|1|Transport paper|
 |2|Fold paper|
 |3|Cut paper|
 |4|Glue paper|
