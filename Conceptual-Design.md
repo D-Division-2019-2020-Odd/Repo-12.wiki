@@ -1,3 +1,18 @@
+Problem Defination:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 |SL.NO|FUNCTIONS OF SYSTEM|
 |----|----|
 |1|Intake the paper|
