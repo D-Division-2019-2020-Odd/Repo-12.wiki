@@ -18,17 +18,6 @@ access of raw materials,time duration,quality of paper,executable design and con
 
 
 
-
-
-
-
-
-
-
-
-
-
-
 |SL.NO|FUNCTIONS OF SYSTEM|
 |----|----|
 |1|Intake the paper|
@@ -40,4 +29,12 @@ access of raw materials,time duration,quality of paper,executable design and con
 
 
 Function tree:
+
+
+
+Morphological chart:
+
+|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|---|---|---|---|---|
+|Fold paper|
 
