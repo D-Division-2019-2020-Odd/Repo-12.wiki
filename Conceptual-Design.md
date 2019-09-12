@@ -1,4 +1,17 @@
-Problem Defination:
+## Problem Defination:
+        
+A bag manufacturing company has received requirement from malls to design and manufacture various kinds of paper bags.It is now looking for a machine which can make paper bags.the machine should be automatic. It contains the process of folding the paper,transport of paper,cutting of paper,gluing the paper,end folding of paper and indication of end of process.the machine should be fully automatic and userfriendly the machine should be portable, the paper bags must manufactured using newspaper for the use of medical purpose.The machine should cost less than 3000 and size of the machine should be as follows L-3ft,W-2ft,H-2ft. The size of the bag to be manufactured is W-10.5 and L-15.5 cm.Cost of labours
+access of raw materials,time duration,quality of paper,executable design and control framework and production capacity acts as an objectives.  
+
+## List of user actions and system behaviour :
+***
+|## SL.NO|USER ACTION|SYSTEM BEHAVIOUR|
+|----|----|----|
+|1|Insert paper|Fold paper,Cut paper,Transport paper,Glue paper|
+|2|Collect the product|Displays THANKYOU|
+
+
+## Black Box Model:
 
 
 
@@ -21,8 +34,7 @@ Problem Defination:
 |4|Glue paper|
 |5|Indication of end process|
 
-***
-|SL.NO|USER ACTION|SYSTEM BEHAVIOUR|
-|----|----|----|
-|1|Insert paper|Fold paper,Cut paper,Transport paper,Glue paper|
-|2|Collect the product|Displays THANKYOU|
+
+
+Function tree:
+
