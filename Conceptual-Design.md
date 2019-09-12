@@ -36,5 +36,8 @@ Morphological chart:
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |---|---|---|---|---|
-|Fold paper|
+|Fold paper|Hydraulics||||
+|Transport of paper|Belt drive|Roller|Gear drive|Rope drive|
+|Gluing the paper|syringe|glue bottle|tube slider|glue stick|
+|Indication of process completion|LED display|Alaram|LED light|music| 
 
