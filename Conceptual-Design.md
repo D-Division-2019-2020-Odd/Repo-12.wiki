@@ -70,4 +70,16 @@ Morphological chart:
 
 # DESIGN IDEA 3
 
+
+
+## components used
+
+* ropes
+* pulleys
+* fiber plate folders
+* glue bottles
+* collector
+* led lights
+
+
 # DESIGN IDEA 4
