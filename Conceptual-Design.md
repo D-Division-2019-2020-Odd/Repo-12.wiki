@@ -69,6 +69,7 @@ Morphological chart:
 * alarm 
 
 # DESIGN IDEA 3
+![machine design 3](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/ROPE%20DESIGN%20(2).jfif)
 
 
 
