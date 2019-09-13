@@ -41,3 +41,11 @@ Morphological chart:
 |Gluing the paper|syringe|glue bottle|tube slider|glue stick|
 |Indication of process completion|LED display|Alaram|LED light|music| 
 
+
+# DESIGN IDEA 1
+
+# DESIGN IDEA 2
+
+# DESIGN IDEA 3
+
+# DESIGN IDEA 4
