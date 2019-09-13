@@ -50,7 +50,7 @@ Morphological chart:
 
 * conveyor Belt
 * pressers
-* glue tube with hydraulics
+* glue syringe with hydraulics
 * wooden pieces  with hydraulics for folding
 * collector
 * display screen
@@ -84,3 +84,12 @@ Morphological chart:
 
 
 # DESIGN IDEA 4
+
+![machine design 4](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/GEAR%20DESIGN%202%20(2).jfif)
+
+* gears
+* pressers
+* glue tube with hydraulics
+* metal plate folder
+* collector
+* music
