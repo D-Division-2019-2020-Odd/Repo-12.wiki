@@ -32,7 +32,9 @@ Function tree:
 
 ![function tree](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/function%20tree.jfif)
 
-# Glass box
+# Glass box:
+
+![glass box](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/glass%20box.jfif)
 
 
 
