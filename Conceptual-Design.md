@@ -44,6 +44,18 @@ Morphological chart:
 
 # DESIGN IDEA 1
 
+![MACHINE DESIGN 1](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/BELT%20DESIGN%202%20(2).jfif)
+
+## COMPONENTS USED
+
+* conveyor Belt
+* pressers
+* glue tube with hydraulics
+* wooden pieces  with hydraulics for folding
+* collector
+* display screen
+
+
 # DESIGN IDEA 2
 
 # DESIGN IDEA 3
