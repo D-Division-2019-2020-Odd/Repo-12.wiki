@@ -30,6 +30,10 @@ access of raw materials,time duration,quality of paper,executable design and con
 
 Function tree:
 
+![function tree](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/function%20tree.jfif)
+
+# Glass box
+
 
 
 Morphological chart:
