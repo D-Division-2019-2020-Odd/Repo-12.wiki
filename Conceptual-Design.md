@@ -1,7 +1,7 @@
 ## Problem Defination:
         
-A bag manufacturing company has received requirement from malls to design and manufacture various kinds of paper bags.It is now looking for a machine which can make paper bags.the machine should be automatic. It contains the process of folding the paper,transport of paper,cutting of paper,gluing the paper,end folding of paper and indication of end of process.the machine should be fully automatic and userfriendly the machine should be portable, the paper bags must manufactured using newspaper for the use of medical purpose.The machine should cost less than 3000 and size of the machine should be as follows L-3ft,W-2ft,H-2ft. The size of the bag to be manufactured is W-10.5 and L-15.5 cm.Cost of labours
-access of raw materials,time duration,quality of paper,executable design and control framework and production capacity acts as an objectives.
+A bag manufacturing company has received requirement from malls to design and manufacture various kinds of paper bags.
+It is now looking for a machine which can make paper bags.the machine should be automatic. It contains the process of folding the paper,transport of paper,cutting of paper,gluing the paper,end folding of paper and indication of end of process.the machine should be fully automatic and userfriendly the machine should be portable, the paper bags must manufactured using newspaper for the use of medical purpose.The machine should cost less than 3000 and size of the machine should be as follows L-3ft,W-2ft,H-2ft. The size of the bag to be manufactured is W-10.5 and L-15.5 cm.
 
 
 ## List of user actions and system behaviour :
@@ -14,7 +14,7 @@ access of raw materials,time duration,quality of paper,executable design and con
 
 ## Black Box Model:
 
-![Black box](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/IMG-20190911-WA0005.jpg)
+
 
 
 
@@ -30,11 +30,9 @@ access of raw materials,time duration,quality of paper,executable design and con
 
 Function tree:
 
-![function tree](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/function%20tree.jfif)
+
 
 # Glass box:
-
-![glass box](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/glass%20box.jfif)
 
 
 
