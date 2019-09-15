@@ -68,7 +68,7 @@ It is now looking for a machine which can make paper bags.the machine should be 
 
 # DESIGN IDEA 2
 
-![machine design 2](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/ROLL%20DESIGN%203.jfif)
+
 
 ## components used
 
