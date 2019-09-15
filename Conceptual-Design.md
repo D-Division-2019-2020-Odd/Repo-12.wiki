@@ -49,7 +49,7 @@ It is now looking for a machine which can make paper bags.the machine should be 
 |Fold paper|wooden piece|plastic|fibre piece|metal piece|
 |Transport of paper|Belt drive|Roller|Gear drive|Rope drive|
 |Gluing the paper|syringe|glue bottle|tube slider|glue stick|
-|Indication of process completion|LED display|Alaram|LED light|music| 
+|Indication of process completion|LED display|Alarm|LED light|music| 
 
 
 # DESIGN IDEA 1
