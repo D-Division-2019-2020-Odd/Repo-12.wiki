@@ -38,7 +38,7 @@ It is now looking for a machine which can make paper bags.the machine should be 
 
 # Glass box:
 
-![glass box](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/glass%20box%202.jfif)
+![glass box](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/GLASS%20BOX%202.png)
 
 
 
