@@ -32,7 +32,7 @@ It is now looking for a machine which can make paper bags.the machine should be 
 
 # Function tree:
 
-![function tree](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/function%20tree%202.jfif)
+![function tree](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/FUNCTION%20TREE_rep.jpg)
 
 
 
