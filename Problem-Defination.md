@@ -30,6 +30,7 @@ Step 1 : Prepare a list of design objectives:
 |---|---|
 |01|user friendly|
 |02|portable|
+|03|cost|
 |04|quality of paper|
 |05|automatic|
 
