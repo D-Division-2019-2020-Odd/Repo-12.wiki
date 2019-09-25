@@ -47,7 +47,7 @@
 ||Portable|-1||
 ||Quality of paper|-1||
 ||Cost|-2||
-||Automatic|||
+||Automatic|+1||
 
 
 
