@@ -96,6 +96,26 @@ Glue paper:
    There is a energy interaction between glue of paper and transport of paper, since there is a transmission of power.Gluing of paper is done in a such a way that the glue is applied to only a certain part of the paper where it is necessary.There is a material interaction between the fold of paper,gluing of paper,transport of paper and process completion. Then size of the paper is adjusted and is transported again to fold.All the sub systems are spatially interconnected.
 
 
+Transport of paper:
+
+
+|Interactions|Fold paper|Glue paper|Process completion|
+|---|---|---|---|
+|Energy interaction|Yes|Yes|Yes|
+|Data interaction|no|no|no|
+|Material interaction|yes|yes|yes|
+|Spatial interaction|yes|yes|yes|
+
+
+There is a energy interaction between transport of paper and process completion, since there is a transmission of power.Transport of folded paper is done in a such a way that paper is collected at the end with some notification.There is again a material interaction between the fold of paper,gluing of paper,transport of paper and process completion.All the sub systems are spatially interconnected.
+
+
+
+
+
+
+
+
 
 
 
