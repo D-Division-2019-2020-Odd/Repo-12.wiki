@@ -111,6 +111,8 @@ There is a energy interaction between transport of paper and process completion,
 
 
 Process completion:
+
+
 |Interactions|Fold paper|Glue paper|Transport paper|
 |---|---|---|---|
 |Energy interaction|no|no|Yes|
