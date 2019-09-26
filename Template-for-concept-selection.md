@@ -49,8 +49,9 @@
 ||Cost|-2||
 ||Automatic|+1||
 
+# Clustering of sub-function and functions into glass box/function tree.
+![](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/subsystems%20of%20function%20tree.png)
 
-# clustering of sub-function and functions into sub functions
 
 
 
