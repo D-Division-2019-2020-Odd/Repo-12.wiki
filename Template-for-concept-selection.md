@@ -28,26 +28,26 @@
 
 |Design Idea No.|Objective|Score given|Justification|
 |---|---|---|---|
-|1|User friendly|+2||
-||Portable|+1||
-||Quality of paper|-1||
-||Cost|+2||
-||Automatic|+1||
-|2|User friendly|+1||
-||Portable|-1||
-||Quality of paper|-1||
-||Cost|+1||
-||Automatic|+1||
+|1|User friendly|++||
+||Portable|+||
+||Quality of paper|-||
+||Cost|++||
+||Automatic|+||
+|2|User friendly|+||
+||Portable|-||
+||Quality of paper|-||
+||Cost|+||
+||Automatic|+||
 |3|User friendly|0||
 ||Portable|0||
 ||Quality of paper|0||
 ||Cost|0||
 ||Automatic|0||
-|4|User friendly|-1||
-||Portable|-1||
-||Quality of paper|-1||
-||Cost|-2||
-||Automatic|+1||
+|4|User friendly|-||
+||Portable|-||
+||Quality of paper|-||
+||Cost|--||
+||Automatic|+||
 
 # Clustering of sub-function and functions into glass box/function tree.
 ![](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/subsystems%20of%20function%20tree.png)
