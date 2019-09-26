@@ -52,6 +52,27 @@
 # Clustering of sub-function and functions into glass box/function tree.
 ![](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/subsystems%20of%20function%20tree.png)
 
+# Identified list of sub-functions :
+|SL.NO.|SUB-FUNCTION NAMES|
+|----|----|
+|1|Fold paper|
+|2|Glue paper|
+|3|Transport paper|
+|4|Process completion|
+
+# System interaction details table (for all the systems) :
+## Interaction details :-
+### Material interactions:- Solids,liquids and gases that flows from one sub-system to the next.
+
+### Energy interactions :- Energies that must be transmitted or shielded between sub-systems.
+
+### Data interactions :- Signals(electrical/visual) that must be processed from one sub-system to the next.
+
+### Spacial interactions :- Geometrical dimensions,degrees of freedom,tolerants and constraints that must be maintained between the the sub-systems.
+
+
+
+
 
 
 
