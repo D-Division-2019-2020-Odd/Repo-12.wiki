@@ -110,6 +110,21 @@ Transport of paper:
 There is a energy interaction between transport of paper and process completion, since there is a transmission of power.Transport of folded paper is done in a such a way that paper is collected at the end with some notification.There is again a material interaction between the fold of paper,gluing of paper,transport of paper and process completion.All the sub systems are spatially interconnected.
 
 
+Process completion:
+|Interactions|Fold paper|Glue paper|Transport paper|
+|---|---|---|---|
+|Energy interaction|no|no|Yes|
+|Data interaction|no|no|no|
+|Material interaction|no|no|yes|
+|Spatial interaction|no|no|no|
+
+There is a no energy interaction between fold of paper and process completion, since there is a no reverse transmission of power.Transport of folded paper is done in a such a way that paper is collected at the end with some notification which does not happen in reverse .There is no any  material interaction between process completion and the fold of paper,gluing of paper,transport of paper .All the sub systems in this  are not spatially interconnected.
+
+
+
+
+
+
 
 
 
