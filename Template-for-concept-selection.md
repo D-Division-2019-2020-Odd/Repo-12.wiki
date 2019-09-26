@@ -70,6 +70,17 @@
 
 ### Spacial interactions :- Geometrical dimensions,degrees of freedom,tolerants and constraints that must be maintained between the the sub-systems.
 
+Fold paper:
+
+|Interactions|Glue paper|Transport paper|Process completion|
+|---|---|---|---|
+|Energy interaction|Yes|Yes|Yes|
+|Data interaction|no|no|no|
+|Material interaction|yes|yes|yes|
+|Spatial interaction|yes|yes|yes|
+
+   There is a energy interaction between fold of paper and notification since there is a transmission of power.The given input is paper and the output is given in the form of paper bag.To fold the paper electrical energy is converted into mechanical energy.There is a material interaction between the fold of paper,gluing of paper,transport of paper and process completion. The size of the paper is adjusted and is transported again to fold.  .All the sub systems are spatially interconnected.
+
 
 
 
