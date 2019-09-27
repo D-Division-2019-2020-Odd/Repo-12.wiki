@@ -28,8 +28,8 @@
 
 |Design Idea No.|Objective|Score given|Justification|
 |---|---|---|---|
-|1|User friendly|++||
-||Portable|+||
+|1|User friendly|++|It is very user friendly becuase it does not contain any complexcity.|
+||Portable|+|As it is 3/2 ft machine so it can be portable.|
 ||Quality of paper|-||
 ||Cost|++||
 ||Automatic|+||
