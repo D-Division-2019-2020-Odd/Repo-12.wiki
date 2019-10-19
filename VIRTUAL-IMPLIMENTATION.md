@@ -24,6 +24,9 @@
 ### Final integration of circuit connections
 ![](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/Screenshot%20(10).png)
 
+## 3D-Modelling
+### Creasing![](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/Screenshot%20(18).png)
+
  
 
 
