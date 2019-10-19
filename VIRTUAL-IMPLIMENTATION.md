@@ -27,6 +27,10 @@
 ## 3D-Modelling
 ### Creasing![](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/Screenshot%20(18).png)
 
+###Gluing
+![](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/Screenshot%20(19).png)
+
+
  
 
 
