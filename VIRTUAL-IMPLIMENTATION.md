@@ -9,4 +9,8 @@
 ![](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/Screenshot%20(63).png)
 
 ### Final integration of sub-functions
+![](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/Screenshot%20(58).png)
+
+## circuit connections
+
 
