@@ -30,6 +30,13 @@
 ###Gluing
 ![](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/Screenshot%20(19).png)
 
+###Folding
+![](![](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/Screenshot%20(20).png))
+
+### Final integration of 3D-Modelling
+
+
+
 
  
 
