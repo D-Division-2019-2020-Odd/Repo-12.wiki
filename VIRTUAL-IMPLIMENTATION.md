@@ -19,6 +19,9 @@
 ![](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/dc2.png)
 
 ### Folding
+![](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/full.png)
+
+### Final integration of circuit connections
 
  
 
