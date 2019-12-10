@@ -9,4 +9,5 @@
 ![GLUING](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/IMG_20191210_104129.jpg)
 
 # INTEGRATED
+![INTEGRATED](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/IMG_20191206_161005653.jpg)
 
