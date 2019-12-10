@@ -3,3 +3,7 @@
 
 
 # sprint2-FOLDING
+![FOLDING](https://github.com/D-Division-2019-2020-Odd/Repo-12/blob/master/IMG_20191210_103818.jpg)
+
+# Sprint3-GLUING
+
